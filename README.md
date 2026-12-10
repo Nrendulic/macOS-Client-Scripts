@@ -1,0 +1,32 @@
+# macOS Client Scripts
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+Scripts that run on managed Macs, mostly as Jamf Pro policy scripts: local accounts, certificates and configuration profiles, the Jamf framework, LaunchDaemons, Wi-Fi troubleshooting, FileVault and Secure Token, and system settings.
+
+## Before you run anything
+
+- **Fill in the placeholders.** Values such as `https://yourinstance.jamfcloud.com`, `user12` or `REDACTED_PASSWORD_2` stand in for your own server, accounts and credentials.
+- **Keep credentials out of scripts.** Prefer Jamf Pro API Roles and Clients with only the privileges a script needs, and pass secrets as script parameters, environment variables or prompts rather than saving them in the file.
+- **Test first.** Run against a test instance or a test Mac before production. Scripts marked *Destructive* delete data.
+
+Most expect to run as root (as Jamf Pro runs policy scripts). Where a script reads `$4`, `$5`... it takes Jamf Pro script parameters.
+
+## Contents
+
+<!-- CONTENTS:START -->
+### [Accounts-Users](Accounts-Users)
+
+Local accounts and the logged-in user.
+
+| File | What it does |
+|---|---|
+| [`Delete_User_Profiles.sh`](Accounts-Users/Delete_User_Profiles.sh) | Delete every local account and home folder except administrator, Guest and Shared. Destructive |
+| [`Delete_User_Profiles_Numeric_Names.sh`](Accounts-Users/Delete_User_Profiles_Numeric_Names.sh) | Delete local accounts (and home folders) whose names contain digits. Destructive |
+| [`Get_Logged_In_User.sh`](Accounts-Users/Get_Logged_In_User.sh) | Get the console user and their UID |
+| [`Run_Command_As_Logged_In_User.sh`](Accounts-Users/Run_Command_As_Logged_In_User.sh) | Snippet: run a command as the console user with su -l |
+<!-- CONTENTS:END -->
+
+## License
+
+[MIT](LICENSE). Provided as-is, without warranty. These are personal scripts, not official Jamf products.
