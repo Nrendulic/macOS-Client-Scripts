@@ -25,6 +25,14 @@ Local accounts and the logged-in user.
 | [`Delete_User_Profiles_Numeric_Names.sh`](Accounts-Users/Delete_User_Profiles_Numeric_Names.sh) | Delete local accounts (and home folders) whose names contain digits. Destructive |
 | [`Get_Logged_In_User.sh`](Accounts-Users/Get_Logged_In_User.sh) | Get the console user and their UID |
 | [`Run_Command_As_Logged_In_User.sh`](Accounts-Users/Run_Command_As_Logged_In_User.sh) | Snippet: run a command as the console user with su -l |
+
+### [Certificates-Profiles](Certificates-Profiles)
+
+Keychain certificates and configuration profiles.
+
+| File | What it does |
+|---|---|
+| [`Delete_Keychain_Certificate.sh`](Certificates-Profiles/Delete_Keychain_Certificate.sh) | Remove every matching certificate from the System keychain |
 <!-- CONTENTS:END -->
 
 ## License
