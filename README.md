@@ -33,6 +33,7 @@ Keychain certificates and configuration profiles.
 | File | What it does |
 |---|---|
 | [`Delete_Keychain_Certificate.sh`](Certificates-Profiles/Delete_Keychain_Certificate.sh) | Remove every matching certificate from the System keychain |
+| [`Remove_User_Configuration_Profile.sh`](Certificates-Profiles/Remove_User_Configuration_Profile.sh) | Remove a user-level configuration profile |
 <!-- CONTENTS:END -->
 
 ## License
