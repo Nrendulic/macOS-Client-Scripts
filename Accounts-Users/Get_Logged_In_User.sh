@@ -1,12 +1,12 @@
-currentuser=$(/bin/ls -la /dev/console | /usr/bin/cut -d ' ' -f 4)
-su -l $currentuser -c
+currentUser=$(/bin/ls -la /dev/console | /usr/bin/cut -d ' ' -f 4)
+su -l $currentUser -c
 
 Example 1:
 
 #!/bin/bash
 
-currentuser=$(/bin/ls -la /dev/console | /usr/bin/cut -d ' ' -f 4)
-su -l $currentuser -c "defaults write com.apple.TextInputMenu visible -bool true"
+currentUser=$(/bin/ls -la /dev/console | /usr/bin/cut -d ' ' -f 4)
+su -l $currentUser -c "defaults write com.apple.TextInputMenu visible -bool true"
 
 
 

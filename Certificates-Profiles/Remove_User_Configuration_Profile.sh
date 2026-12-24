@@ -4,7 +4,7 @@
 loggedInUser=$(/usr/bin/stat -f "%Su" /dev/console)
 
 # Profile identifier to remove (must match profileIdentifier, not name)
-profileIdentifier="com.example.userprofile"
+profileIdentifier="com.yourCompany.profileName"
 
 # Log
 echo "Logged-in user: $loggedInUser"

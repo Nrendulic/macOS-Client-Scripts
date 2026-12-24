@@ -2,7 +2,7 @@
 # This script will remove all instances of a system keychain cert where: 
 # 1) The certificate subject matches the cert subject below. 
 # 2) It does not have the latest expiration date.
-certSubject="Common-text-here i.e domain name"
+certSubject="yourCertificateSubject"
 certList=$( security find-certificate -c "${certSubject}" -p -a )
 # echo "$certList"
 # exit
@@ -12,11 +12,11 @@ certList=$( echo "$certList" | sed 's/ //g' )
 # Put a space after the end of each cert
 certList=$( echo "$certList" | sed 's/-----ENDCERTIFICATE-----/-----ENDCERTIFICATE----- /g' )
 # echo "$certList"
-OIFS="$IFS"
+oldIfs="$IFS"
 IFS=' '
 # read -a certArray <<< "${certList}"
 declare -a certArray=($certList)
-IFS="$OIFS"
+IFS="$oldIfs"
 i=-1
 dateHashList=''
 # Print what we got...
@@ -35,9 +35,9 @@ for cert in "${certArray[@]}"; do
   certDateFormatted=`date -jf "%b %d %T %Y %Z" "${certDate}" +%Y%m%d%H%M%S`
   echo "Cert ${i} : ${certDate} => $certDateFormatted"
   echo "Cert ${i} : ${certMD5}"
-  NL=$'
+  newLine=$'
 '
-  dateHashList="${dateHashList}${NL}${certDateFormatted} ${certMD5}"
+  dateHashList="${dateHashList}${newLine}${certDateFormatted} ${certMD5}"
 done
 echo
 dateHashList=$( echo "$dateHashList" | sort | uniq )
@@ -46,7 +46,7 @@ let "lines--"
 echo "[info] There are $lines lines in the certificate date-hash list."
 echo
 i=0
-OIFS="$IFS"
+oldIfs="$IFS"
 IFS=$'
 '       # make newlines the only separator
 for dateHash in $dateHashList; do
@@ -62,5 +62,5 @@ sudo security delete-certificate -Z $hash /Library/Keychains/System.keychain
     echo "=> This cert will not be touched because it has the latest expiration date."
   fi
 done
-IFS="$OIFS"
+IFS="$oldIfs"
 exit 0
