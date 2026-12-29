@@ -46,6 +46,7 @@ Build LaunchDaemons and plists from a script.
 | [`Create_LaunchDaemon_And_Script_Heredoc.sh`](LaunchDaemons-Plists/Create_LaunchDaemon_And_Script_Heredoc.sh) | Write a LaunchDaemon and its script with heredocs |
 | [`Create_LaunchDaemon_With_Defaults.sh`](LaunchDaemons-Plists/Create_LaunchDaemon_With_Defaults.sh) | Build a LaunchDaemon key by key with defaults write |
 | [`Create_Script_And_LaunchDaemon_Heredoc.sh`](LaunchDaemons-Plists/Create_Script_And_LaunchDaemon_Heredoc.sh) | Write a script and the LaunchDaemon that runs it |
+| [`Create_Script_And_LaunchDaemon_Heredoc_v2.sh`](LaunchDaemons-Plists/Create_Script_And_LaunchDaemon_Heredoc_v2.sh) | Version 2 of the script and LaunchDaemon builder |
 <!-- CONTENTS:END -->
 
 ## License
