@@ -67,6 +67,14 @@ FileVault, Secure Token and Bootstrap Token.
 | [`Repair_Bootstrap_Token.sh`](Security-FileVault/Repair_Bootstrap_Token.sh) | Remove and re-escrow the Bootstrap Token with profiles (scripted with expect) |
 | [`Reset_Secure_Token.sh`](Security-FileVault/Reset_Secure_Token.sh) | Turn a user's Secure Token off and on, prompting in Terminal |
 | [`Toggle_Secure_Token.sh`](Security-FileVault/Toggle_Secure_Token.sh) | Turn a user's Secure Token off and on, prompting with dialogs |
+
+### [System-Settings](System-Settings)
+
+System configuration.
+
+| File | What it does |
+|---|---|
+| [`Enable_Remote_Management.sh`](System-Settings/Enable_Remote_Management.sh) | Turn on SSH and Remote Management (ARD) for one admin user |
 <!-- CONTENTS:END -->
 
 ## License
