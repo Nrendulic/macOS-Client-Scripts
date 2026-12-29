@@ -56,6 +56,14 @@ Wi-Fi troubleshooting.
 | File | What it does |
 |---|---|
 | [`WiFi_Debug_Logging.sh`](Network-WiFi/WiFi_Debug_Logging.sh) | Turn Wi-Fi debug logging on |
+
+### [Security-FileVault](Security-FileVault)
+
+FileVault, Secure Token and Bootstrap Token.
+
+| File | What it does |
+|---|---|
+| [`Enable_FileVault_User_Prompt.sh`](Security-FileVault/Enable_FileVault_User_Prompt.sh) | Prompt the user to turn FileVault on |
 <!-- CONTENTS:END -->
 
 ## License
