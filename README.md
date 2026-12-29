@@ -49,6 +49,14 @@ Build LaunchDaemons and plists from a script.
 | [`Create_Script_And_LaunchDaemon_Heredoc_v2.sh`](LaunchDaemons-Plists/Create_Script_And_LaunchDaemon_Heredoc_v2.sh) | Version 2 of the script and LaunchDaemon builder |
 | [`Make_Plist_Uber_File.sh`](LaunchDaemons-Plists/Make_Plist_Uber_File.sh) | PlistBuddy reference: create and edit plist keys |
 
+### [Logs-Diagnostics](Logs-Diagnostics)
+
+Collect and upload diagnostics.
+
+| File | What it does |
+|---|---|
+| [`Upload_File_To_Jamf.sh`](Logs-Diagnostics/Upload_File_To_Jamf.sh) | Upload a file from the Mac to its computer record as an attachment |
+
 ### [Network-WiFi](Network-WiFi)
 
 Wi-Fi troubleshooting.
