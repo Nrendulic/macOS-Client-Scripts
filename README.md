@@ -43,6 +43,7 @@ Build LaunchDaemons and plists from a script.
 | File | What it does |
 |---|---|
 | [`Check_Running_Service.sh`](LaunchDaemons-Plists/Check_Running_Service.sh) | Check whether a launchd service is loaded |
+| [`Create_LaunchDaemon_And_Script_Heredoc.sh`](LaunchDaemons-Plists/Create_LaunchDaemon_And_Script_Heredoc.sh) | Write a LaunchDaemon and its script with heredocs |
 <!-- CONTENTS:END -->
 
 ## License
