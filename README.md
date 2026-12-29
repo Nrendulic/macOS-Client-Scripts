@@ -85,6 +85,7 @@ Ask the user for input.
 | File | What it does |
 |---|---|
 | [`Prompt_For_Email.sh`](User-Prompts/Prompt_For_Email.sh) | Ask the user for their email address and submit it with jamf recon |
+| [`Prompt_For_Username.sh`](User-Prompts/Prompt_For_Username.sh) | Ask the user for their username and submit it with jamf recon |
 <!-- CONTENTS:END -->
 
 ## License
