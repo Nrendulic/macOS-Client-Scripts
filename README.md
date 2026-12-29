@@ -44,6 +44,7 @@ The Jamf binary, management account and Self Service.
 |---|---|
 | [`Delete_And_Recreate_Management_Account.sh`](Jamf-Framework/Delete_And_Recreate_Management_Account.sh) | Delete the management account, then recreate it through a policy |
 | [`Get_APNS_Topic.sh`](Jamf-Framework/Get_APNS_Topic.sh) | Report the MDM APNs topic from apsctl (EA format) |
+| [`Jamf_Manage.sh`](Jamf-Framework/Jamf_Manage.sh) | Run jamf manage and log when it ran |
 
 ### [LaunchDaemons-Plists](LaunchDaemons-Plists)
 
