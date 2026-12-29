@@ -46,6 +46,7 @@ The Jamf binary, management account and Self Service.
 | [`Get_APNS_Topic.sh`](Jamf-Framework/Get_APNS_Topic.sh) | Report the MDM APNs topic from apsctl (EA format) |
 | [`Jamf_Manage.sh`](Jamf-Framework/Jamf_Manage.sh) | Run jamf manage and log when it ran |
 | [`Offload_Network_State_Change_Trigger.sh`](Jamf-Framework/Offload_Network_State_Change_Trigger.sh) | Proof of concept: run a local script on every network change via a LaunchDaemon |
+| [`Remove_And_Reinstall_Self_Service.sh`](Jamf-Framework/Remove_And_Reinstall_Self_Service.sh) | Remove Self Service and its support folder, then run jamf policy to reinstall it |
 
 ### [LaunchDaemons-Plists](LaunchDaemons-Plists)
 
