@@ -76,6 +76,7 @@ System configuration.
 |---|---|
 | [`Enable_Remote_Management.sh`](System-Settings/Enable_Remote_Management.sh) | Turn on SSH and Remote Management (ARD) for one admin user |
 | [`Remove_Files_By_Path.sh`](System-Settings/Remove_Files_By_Path.sh) | Delete files or folders passed as Jamf script parameters |
+| [`Rename_Computer.sh`](System-Settings/Rename_Computer.sh) | Rename the Mac from its model and serial number |
 <!-- CONTENTS:END -->
 
 ## License
