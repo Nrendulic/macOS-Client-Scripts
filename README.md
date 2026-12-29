@@ -64,6 +64,7 @@ FileVault, Secure Token and Bootstrap Token.
 | File | What it does |
 |---|---|
 | [`Enable_FileVault_User_Prompt.sh`](Security-FileVault/Enable_FileVault_User_Prompt.sh) | Prompt the user to turn FileVault on |
+| [`Repair_Bootstrap_Token.sh`](Security-FileVault/Repair_Bootstrap_Token.sh) | Remove and re-escrow the Bootstrap Token with profiles (scripted with expect) |
 <!-- CONTENTS:END -->
 
 ## License
