@@ -36,6 +36,14 @@ Keychain certificates and configuration profiles.
 | [`Remove_User_Configuration_Profile.sh`](Certificates-Profiles/Remove_User_Configuration_Profile.sh) | Remove a user-level configuration profile |
 | [`Remove_User_Configuration_Profile_Prompt.sh`](Certificates-Profiles/Remove_User_Configuration_Profile_Prompt.sh) | Remove a user-level profile, prompting for the user's password |
 
+### [Jamf-Framework](Jamf-Framework)
+
+The Jamf binary, management account and Self Service.
+
+| File | What it does |
+|---|---|
+| [`Delete_And_Recreate_Management_Account.sh`](Jamf-Framework/Delete_And_Recreate_Management_Account.sh) | Delete the management account, then recreate it through a policy |
+
 ### [LaunchDaemons-Plists](LaunchDaemons-Plists)
 
 Build LaunchDaemons and plists from a script.
